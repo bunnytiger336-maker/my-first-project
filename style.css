@@ -1,7 +1,7 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: linear-gradient(to right, #6a11cb, #2575fc);
+    background: linear-gradient(to right, #cd5fde, #5a91ef);
     color: white;
     text-align: center;
 }
@@ -54,4 +54,4 @@ nav a:hover {
 footer {
     background: rgba(0, 0, 0, 0.3);
     padding: 20px;
-}
+}                                                                                                                                                                                   
